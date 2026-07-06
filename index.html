@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tuần Không Ỷ Lại</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="bg bg1"></div>
+
+    <div class="bg bg2"></div>
+
+    <div class="bg bg3"></div>
+
+    <!-- Container -->
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                🌱
+
+            </div>
+
+            <h2>
+
+                Tuần Không Ỷ Lại
+
+            </h2>
+
+            <nav>
+
+                <button class="menu-btn active"
+                        data-page="home">
+
+                    🏠 Trang chủ
+
+                </button>
+
+                <button class="menu-btn"
+                        data-page="challenge">
+
+                    🎯 Thử thách
+
+                </button>
+
+                <button class="menu-btn"
+                        data-page="statistics">
+
+                    📊 Thống kê
+
+                </button>
+
+                <button class="menu-btn"
+                        data-page="journal">
+
+                    📖 Nhật ký
+
+                </button>
+
+                <button class="menu-btn"
+                        data-page="settings">
+
+                    ⚙️ Cài đặt
+
+                </button>
+
+            </nav>
+
+            <div class="sidebar-footer">
+
+                <div class="level-box">
+
+                    <h4>
+
+                        Cấp độ
+
+                    </h4>
+
+                    <span id="level">
+
+                        🌱 Người mới
+
+                    </span>
+
+                </div>
+
+                <div class="xp-box">
+
+                    <div class="xp-top">
+
+                        <span>XP</span>
+
+                        <span id="xpValue">
+
+                            0 / 100
+
+                        </span>
+
+                    </div>
+
+                    <div class="xp-bar">
+
+                        <div id="xpFill"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Main -->
+
+        <main class="content">
+
+            <!-- HEADER -->
+
+            <header>
+
+                <div>
+
+                    <h1>
+
+                        Xin chào 👋
+
+                    </h1>
+
+                    <p>
+
+                        Chào mừng bạn đến với hành trình rèn luyện tính tự lập trong 7 ngày.
+
+                    </p>
+
+                </div>
+
+                <div class="header-right">
+
+                    <div class="score-card">
+
+                        ⭐
+
+                        <span id="score">
+
+                            0
+
+                        </span>
+
+                        điểm
+
+                    </div>
+
+                    <div class="avatar">
+
+                        👤
+
+                    </div>
+
+                </div>
+
+            </header>
+                        <!-- ===========================
+                 HOME PAGE
+            ============================ -->
+
+            <section class="page active-page" id="home">
+
+                <div class="dashboard-grid">
+
+                    <!-- LEFT -->
+
+                    <div class="left-panel">
+
+                        <!-- Weekly Progress -->
+
+                        <div class="card progress-card">
+
+                            <h2>🌟 Tiến độ tuần</h2>
+
+                            <div class="progress-wrapper">
+
+                                <div class="progress-circle">
+
+                                    <svg width="230" height="230">
+
+                                        <circle
+                                            class="progress-bg"
+                                            cx="115"
+                                            cy="115"
+                                            r="90">
+                                        </circle>
+
+                                        <circle
+                                            id="weekProgressCircle"
+                                            class="progress-value"
+                                            cx="115"
+                                            cy="115"
+                                            r="90">
+                                        </circle>
+
+                                    </svg>
+
+                                    <div class="progress-text">
+
+                                        <h1 id="weekPercent">
+
+                                            0%
+
+                                        </h1>
+
+                                        <span>
+
+                                            Hoàn thành
+
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Today -->
+
+                        <div class="card today-card">
+
+                            <h2>
+
+                                📌 Nhiệm vụ hôm nay
+
+                            </h2>
+
+                            <h3 id="todayTitle">
+
+                                Chưa xác định
+
+                            </h3>
+
+                            <p id="todayDescription">
+
+                                Hệ thống sẽ tự động hiển thị nhiệm vụ tương ứng với ngày hiện tại.
+
+                            </p>
+
+                            <button id="goChallenge">
+
+                                Bắt đầu thử thách →
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT -->
+
+                    <div class="right-panel">
+
+                        <div class="card">
+
+                            <h2>
+
+                                📅 Thử thách trong tuần
+
+                            </h2>
+
+                            <div class="week-list">
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Thứ 2
+
+                                    </span>
+
+                                    <strong>
+
+                                        Tự sắp xếp góc học tập
+
+                                    </strong>
+
+                                    <div class="status" id="d2">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Thứ 3
+
+                                    </span>
+
+                                    <strong>
+
+                                        Tự lập kế hoạch học
+
+                                    </strong>
+
+                                    <div class="status" id="d3">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Thứ 4
+
+                                    </span>
+
+                                    <strong>
+
+                                        Tự giải quyết vấn đề nhỏ
+
+                                    </strong>
+
+                                    <div class="status" id="d4">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Thứ 5
+
+                                    </span>
+
+                                    <strong>
+
+                                        Tự đưa ra quyết định
+
+                                    </strong>
+
+                                    <div class="status" id="d5">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Thứ 6
+
+                                    </span>
+
+                                    <strong>
+
+                                        Chủ động trong làm việc nhóm
+
+                                    </strong>
+
+                                    <div class="status" id="d6">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Thứ 7
+
+                                    </span>
+
+                                    <strong>
+
+                                        Tự quản lý thời gian
+
+                                    </strong>
+
+                                    <div class="status" id="d7">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                                <div class="day-item">
+
+                                    <span>
+
+                                        Chủ nhật
+
+                                    </span>
+
+                                    <strong>
+
+                                        Tự đánh giá bản thân
+
+                                    </strong>
+
+                                    <div class="status" id="cn">
+
+                                        ⏳
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Quick Stats -->
+
+                        <div class="card quick-card">
+
+                            <h2>
+
+                                📈 Tổng quan
+
+                            </h2>
+
+                            <div class="quick-grid">
+
+                                <div>
+
+                                    <h1 id="completeCount">
+
+                                        0
+
+                                    </h1>
+
+                                    <span>
+
+                                        Đã hoàn thành
+
+                                    </span>
+
+                                </div>
+
+                                <div>
+
+                                    <h1 id="streak">
+
+                                        0
+
+                                    </h1>
+
+                                    <span>
+
+                                        Chuỗi ngày
+
+                                    </span>
+
+                                </div>
+
+                                <div>
+
+                                    <h1 id="journalCount">
+
+                                        0
+
+                                    </h1>
+
+                                    <span>
+
+                                        Nhật ký
+
+                                    </span>
+
+                                </div>
+
+                                <div>
+
+                                    <h1 id="badgeCount">
+
+                                        0
+
+                                    </h1>
+
+                                    <span>
+
+                                        Huy hiệu
+
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+                        <!-- ===========================
+                 CHALLENGE PAGE
+            ============================ -->
+
+            <section class="page" id="challenge">
+
+                <div class="challenge-layout">
+
+                    <!-- Danh sách ngày -->
+
+                    <div class="challenge-sidebar">
+
+                        <div class="card">
+
+                            <h2>📅 Chọn thử thách</h2>
+
+                            <button class="challenge-day active-day" data-day="2">
+                                Thứ 2
+                            </button>
+
+                            <button class="challenge-day" data-day="3">
+                                Thứ 3
+                            </button>
+
+                            <button class="challenge-day" data-day="4">
+                                Thứ 4
+                            </button>
+
+                            <button class="challenge-day" data-day="5">
+                                Thứ 5
+                            </button>
+
+                            <button class="challenge-day" data-day="6">
+                                Thứ 6
+                            </button>
+
+                            <button class="challenge-day" data-day="7">
+                                Thứ 7
+                            </button>
+
+                            <button class="challenge-day" data-day="8">
+                                Chủ nhật
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Nội dung -->
+
+                    <div class="challenge-content">
+
+                        <div class="card">
+
+                            <span class="challenge-tag">
+
+                                Thử thách hôm nay
+
+                            </span>
+
+                            <h1 id="challengeTitle">
+
+                                Tự sắp xếp góc học tập
+
+                            </h1>
+
+                            <p id="challengeGoal">
+
+                                Mục tiêu: Tạo không gian học tập gọn gàng để tăng khả năng tập trung và hình thành thói quen tự lập.
+
+                            </p>
+
+                        </div>
+
+                        <!-- Hướng dẫn -->
+
+                        <div class="card">
+
+                            <h2>
+
+                                🌱 Hướng dẫn thực hiện
+
+                            </h2>
+
+                            <div id="guideContainer">
+
+                                <div class="guide-step">
+
+                                    <div class="guide-number">
+
+                                        1
+
+                                    </div>
+
+                                    <div>
+
+                                        <h3>
+
+                                            Quan sát góc học tập
+
+                                        </h3>
+
+                                        <p>
+
+                                            Xác định những đồ vật không cần thiết hoặc đang bày bừa.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="guide-step">
+
+                                    <div class="guide-number">
+
+                                        2
+
+                                    </div>
+
+                                    <div>
+
+                                        <h3>
+
+                                            Loại bỏ vật dụng không cần thiết
+
+                                        </h3>
+
+                                        <p>
+
+                                            Dọn rác, giấy vụn hoặc các vật không phục vụ cho việc học.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="guide-step">
+
+                                    <div class="guide-number">
+
+                                        3
+
+                                    </div>
+
+                                    <div>
+
+                                        <h3>
+
+                                            Sắp xếp sách vở
+
+                                        </h3>
+
+                                        <p>
+
+                                            Phân loại theo môn học hoặc mức độ sử dụng.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="guide-step">
+
+                                    <div class="guide-number">
+
+                                        4
+
+                                    </div>
+
+                                    <div>
+
+                                        <h3>
+
+                                            Đặt đồ dùng đúng vị trí
+
+                                        </h3>
+
+                                        <p>
+
+                                            Để những vật thường dùng ở nơi dễ lấy.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="guide-step">
+
+                                    <div class="guide-number">
+
+                                        5
+
+                                    </div>
+
+                                    <div>
+
+                                        <h3>
+
+                                            Kiểm tra lại
+
+                                        </h3>
+
+                                        <p>
+
+                                            Lau sạch bàn học và xem không gian đã thật sự gọn gàng chưa.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Mẹo -->
+
+                        <div class="card tip-card">
+
+                            <h2>
+
+                                💡 Mẹo nhỏ
+
+                            </h2>
+
+                            <p id="tipText">
+
+                                Hãy đặt hẹn giờ 10 phút để dọn dẹp. Chỉ cần bắt đầu từ một góc nhỏ, bạn sẽ thấy việc này dễ dàng hơn.
+
+                            </p>
+
+                        </div>
+
+                        <!-- Nhật ký -->
+
+                        <div class="card">
+
+                            <h2>
+
+                                📝 Nhật ký hôm nay
+
+                            </h2>
+
+                            <textarea
+
+                                id="dailyJournal"
+
+                                rows="7"
+
+                                placeholder="Hôm nay mình đã thực hiện như thế nào? Mình gặp khó khăn gì? Điều mình tự hào nhất là gì?">
+
+                            </textarea>
+
+                        </div>
+
+                        <!-- Hoàn thành -->
+
+                        <div class="card">
+
+                            <label class="complete-check">
+
+                                <input
+
+                                    type="checkbox"
+
+                                    id="completeToday">
+
+                                <span>
+
+                                    ✅ Tôi đã hoàn thành thử thách hôm nay.
+
+                                </span>
+
+                            </label>
+
+                            <button id="finishChallenge">
+
+                                🌟 Đánh dấu hoàn thành
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+                        <!-- ===========================
+                 STATISTICS PAGE
+            ============================ -->
+
+            <section class="page" id="statistics">
+
+                <div class="statistics-layout">
+
+                    <!-- Hàng 1 -->
+
+                    <div class="stats-grid">
+
+                        <div class="card stat-card">
+
+                            <div class="stat-icon">
+                                ⭐
+                            </div>
+
+                            <div>
+
+                                <h1 id="totalPoint">
+
+                                    0
+
+                                </h1>
+
+                                <span>
+
+                                    Tổng điểm
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card stat-card">
+
+                            <div class="stat-icon">
+                                🔥
+                            </div>
+
+                            <div>
+
+                                <h1 id="currentStreak">
+
+                                    0
+
+                                </h1>
+
+                                <span>
+
+                                    Chuỗi ngày
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card stat-card">
+
+                            <div class="stat-icon">
+                                🎯
+                            </div>
+
+                            <div>
+
+                                <h1 id="finishRate">
+
+                                    0%
+
+                                </h1>
+
+                                <span>
+
+                                    Tỉ lệ hoàn thành
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card stat-card">
+
+                            <div class="stat-icon">
+                                🏆
+                            </div>
+
+                            <div>
+
+                                <h1 id="badgeNumber">
+
+                                    0
+
+                                </h1>
+
+                                <span>
+
+                                    Huy hiệu
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Biểu đồ -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            📈 Tiến độ hoàn thành trong tuần
+
+                        </h2>
+
+                        <canvas id="weekChart">
+
+                        </canvas>
+
+                    </div>
+
+                    <!-- Tiến độ từng nhiệm vụ -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            📊 Mức độ hoàn thành từng thử thách
+
+                        </h2>
+
+                        <div class="progress-list">
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    📚 Góc học tập
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar2"></div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    📅 Kế hoạch học
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar3"></div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    🧠 Giải quyết vấn đề
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar4"></div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    🎯 Quyết định
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar5"></div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    🤝 Làm việc nhóm
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar6"></div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    ⏰ Quản lý thời gian
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar7"></div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="progress-item">
+
+                                <span>
+
+                                    🌱 Tự đánh giá
+
+                                </span>
+
+                                <div class="bar">
+
+                                    <div class="fill" id="bar8"></div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Thành tích -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            🏅 Thành tích đã đạt
+
+                        </h2>
+
+                        <div class="badge-grid">
+
+                            <div class="badge-item">
+
+                                🌱
+
+                                <span>
+
+                                    Khởi đầu
+
+                                </span>
+
+                            </div>
+
+                            <div class="badge-item">
+
+                                ⭐
+
+                                <span>
+
+                                    3 ngày liên tiếp
+
+                                </span>
+
+                            </div>
+
+                            <div class="badge-item">
+
+                                🔥
+
+                                <span>
+
+                                    7 ngày liên tiếp
+
+                                </span>
+
+                            </div>
+
+                            <div class="badge-item">
+
+                                👑
+
+                                <span>
+
+                                    Hoàn thành tuần
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+                        <!-- ===========================
+                 JOURNAL PAGE
+            ============================ -->
+
+            <section class="page" id="journal">
+
+                <div class="journal-layout">
+
+                    <!-- Viết nhật ký -->
+
+                    <div class="journal-editor">
+
+                        <div class="card">
+
+                            <h2>
+
+                                ✍️ Viết nhật ký hôm nay
+
+                            </h2>
+
+                            <label>
+
+                                Tiêu đề
+
+                            </label>
+
+                            <input
+                                type="text"
+                                id="journalTitle"
+                                placeholder="Ví dụ: Hôm nay mình đã tự lập kế hoạch học rất tốt">
+
+                            <label>
+
+                                Cảm xúc hôm nay
+
+                            </label>
+
+                            <div class="mood-picker">
+
+                                <button class="mood-btn">😁</button>
+
+                                <button class="mood-btn">😊</button>
+
+                                <button class="mood-btn">😐</button>
+
+                                <button class="mood-btn">😔</button>
+
+                                <button class="mood-btn">😫</button>
+
+                            </div>
+
+                            <label>
+
+                                Nội dung
+
+                            </label>
+
+                            <textarea
+
+                                id="journalContent"
+
+                                rows="10"
+
+                                placeholder="Hôm nay mình đã học được điều gì? Khó khăn lớn nhất là gì? Điều khiến mình tự hào nhất là gì?">
+
+                            </textarea>
+
+                            <label>
+
+                                Đánh giá mức độ hoàn thành
+
+                            </label>
+
+                            <input
+
+                                type="range"
+
+                                min="0"
+
+                                max="100"
+
+                                value="80"
+
+                                id="journalRate">
+
+                            <div class="rate-value">
+
+                                <span>
+
+                                    0%
+
+                                </span>
+
+                                <span id="rateNumber">
+
+                                    80%
+
+                                </span>
+
+                                <span>
+
+                                    100%
+
+                                </span>
+
+                            </div>
+
+                            <button id="saveJournal">
+
+                                💾 Lưu nhật ký
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Danh sách -->
+
+                    <div class="journal-history">
+
+                        <div class="card">
+
+                            <div class="journal-top">
+
+                                <h2>
+
+                                    📖 Nhật ký đã lưu
+
+                                </h2>
+
+                                <input
+
+                                    type="search"
+
+                                    id="searchJournal"
+
+                                    placeholder="🔍 Tìm kiếm...">
+
+                            </div>
+
+                            <div id="journalList">
+
+                                <div class="journal-item">
+
+                                    <div class="journal-date">
+
+                                        01/07/2026
+
+                                    </div>
+
+                                    <div class="journal-info">
+
+                                        <h3>
+
+                                            Hôm nay mình đã hoàn thành thử thách
+
+                                        </h3>
+
+                                        <p>
+
+                                            😊 Cảm thấy rất vui vì đã chủ động hoàn thành công việc.
+
+                                        </p>
+
+                                    </div>
+
+                                    <div class="journal-action">
+
+                                        <button>
+
+                                            ✏️
+
+                                        </button>
+
+                                        <button>
+
+                                            🗑️
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+                        <!-- ===========================
+                 SETTINGS PAGE
+            ============================ -->
+
+            <section class="page" id="settings">
+
+                <div class="settings-layout">
+
+                    <!-- Hồ sơ -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            👤 Hồ sơ cá nhân
+
+                        </h2>
+
+                        <label>
+
+                            Tên của bạn
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="userName"
+                            placeholder="Nhập tên của bạn">
+
+                        <label>
+
+                            Mục tiêu tuần này
+
+                        </label>
+
+                        <textarea
+                            id="weeklyGoal"
+                            rows="4"
+                            placeholder="Ví dụ: Hoàn thành đủ 7 thử thách trong tuần..."></textarea>
+
+                    </div>
+
+                    <!-- Giao diện -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            
+
+                            🌙 Chế độ hiển thị
+
+                        </h2>
+
+                        <label class="switch-item">
+
+                            <span>
+
+                                Chế độ tối
+
+                            </span>
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                    id="darkMode">
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </label>
+
+                        <label class="switch-item">
+
+                            <span>
+
+                                Hiệu ứng động
+
+                            </span>
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                    id="animationMode"
+                                    checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </label>
+
+                        <label class="switch-item">
+
+                            <span>
+
+                                Âm thanh hoàn thành
+
+                            </span>
+
+                            <label class="switch">
+
+                                <input
+                                    type="checkbox"
+                                    id="soundMode"
+                                    checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </label>
+
+                    </div>
+
+                    <!-- Dữ liệu -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            💾 Quản lý dữ liệu
+
+                        </h2>
+
+                        <div class="setting-buttons">
+
+                            <button id="exportData">
+
+                                📤 Xuất dữ liệu CSV
+
+                            </button>
+
+                            <button id="importData">
+
+                                📥 Nhập dữ liệu
+
+                            </button>
+
+                            <button id="resetData"
+                                    class="danger">
+
+                                🗑️ Xóa toàn bộ dữ liệu
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Giới thiệu -->
+
+                    <div class="card">
+
+                        <h2>
+
+                            ℹ️ Giới thiệu
+
+                        </h2>
+
+                        <p>
+
+                            <strong>Tuần Không Ỷ Lại</strong> là website hỗ trợ học sinh THPT rèn luyện tính tự lập thông qua chuỗi thử thách kéo dài 7 ngày.
+
+                        </p>
+
+                        <p>
+
+                            Người dùng có thể theo dõi tiến độ, lưu nhật ký, xem thống kê và hình thành thói quen chủ động trong học tập cũng như cuộc sống.
+
+                        </p>
+
+                        <div class="version">
+
+                            Phiên bản 1.0
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Popup -->
+
+    <div
+        class="toast"
+        id="toast">
+
+        Hoàn thành!
+
+    </div>
+
+    <!-- Confetti -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- Chart -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
